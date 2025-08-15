@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Anand Industries | Transformers & Star Light Torch</title>
+    <meta name="description" content="Anand Industries manufactures and trades transformers and the Star Light Torch range. Explore product specs, applications, and request a quote." />
+
+    <!-- Google Font: easy to change or self-host later if desired -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header class="site-header" id="top">
+      <div class="container nav-container">
+        <a href="#home" class="brand" aria-label="Anand Industries home">
+          <!-- Replace text with your own logo image if available: see comment below -->
+          <!-- Example: <img src="assets/images/logo.png" alt="Anand Industries" /> -->
+          <span class="brand-mark">★</span>
+          <span class="brand-text">Anand Industries</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <nav id="primary-navigation" class="nav">
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li class="has-sub">
+              <a href="#products">Products</a>
+              <ul class="sub-menu">
+                <li><a href="#torch">Star Light Torch</a></li>
+                <li><a href="#transformers">Transformers</a></li>
+              </ul>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <a class="button button-accent quote-cta" href="#contact">Request a Quote</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section id="home" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1 class="headline">Powering Progress with Precision</h1>
+            <p class="subhead">
+              Manufacturing and trading high‑quality <strong>Transformers</strong> and the flagship <strong>Star Light Torch</strong> range.
+            </p>
+            <div class="hero-cta">
+              <a class="button button-primary" href="#products">Explore Products</a>
+              <a class="button button-accent" href="#contact">Request a Quote</a>
+            </div>
+            <div class="hero-highlights">
+              <span class="pill">Star Light Torch</span>
+              <span class="pill">Industrial Transformers</span>
+              <span class="pill">Commercial Solutions</span>
+            </div>
+          </div>
+          <div class="hero-media reveal">
+            <!-- Hero image placeholder. Replace with a local image: assets/images/hero.jpg -->
+            <img
+              src="https://placehold.co/640x480/0a1b35/ffffff?text=Anand+Industries"
+              alt="Anand Industries products"
+              loading="eager"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section id="about" class="section about">
+        <div class="container grid-2">
+          <div class="reveal">
+            <h2>About Us</h2>
+            <p>
+              Anand Industries is engaged in manufacturing and trading of <strong>transformers</strong> and <strong>torches</strong>. Over the years, we have built a reputation for delivering reliable power solutions and portable lighting designed for demanding environments.
+            </p>
+            <div class="about-cards">
+              <div class="about-card">
+                <h3>Our History</h3>
+                <p>
+                  Founded with a vision to innovate, Anand Industries has grown by focusing on quality craftsmanship and attentive customer service.
+                </p>
+              </div>
+              <div class="about-card">
+                <h3>Mission</h3>
+                <p>
+                  To empower industries and communities with dependable products that are safe, efficient, and built to last.
+                </p>
+              </div>
+              <div class="about-card">
+                <h3>Values</h3>
+                <p>
+                  Quality, integrity, and continuous improvement guide everything we do.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal">
+            <!-- Replace with company/factory image: assets/images/about.jpg -->
+            <img
+              src="https://placehold.co/640x480/132a4a/ffffff?text=About+Anand+Industries"
+              alt="About Anand Industries"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Products Section -->
+      <section id="products" class="section products">
+        <div class="container">
+          <h2>Our Products</h2>
+
+          <!-- Star Light Torch -->
+          <div id="torch" class="product-block">
+            <div class="product-header">
+              <h3>Star Light Torch</h3>
+              <p>
+                Our flagship portable lighting solution, available in multiple variants to suit your needs.
+              </p>
+            </div>
+
+            <!-- Product gallery grid; replace each image with local files under assets/images/torch-*.jpg -->
+            <div class="gallery">
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/1a3a6b/ffffff?text=Classic" alt="Star Light Torch Classic" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Classic</h4>
+                  <ul class="specs">
+                    <li>Brightness: 500 lm</li>
+                    <li>Battery: AA x 3</li>
+                    <li>Runtime: Up to 8 hours</li>
+                    <li>Waterproof: IPX4</li>
+                    <li>Warranty: 1 year</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/1a3a6b/ffffff?text=Pro" alt="Star Light Torch Pro" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Pro</h4>
+                  <ul class="specs">
+                    <li>Brightness: 1000 lm</li>
+                    <li>Battery: 18650 Li‑ion</li>
+                    <li>Runtime: Up to 12 hours</li>
+                    <li>Waterproof: IPX6</li>
+                    <li>Warranty: 2 years</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/1a3a6b/ffffff?text=Ultra" alt="Star Light Torch Ultra" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Ultra</h4>
+                  <ul class="specs">
+                    <li>Brightness: 1500 lm</li>
+                    <li>Battery: Dual 21700 Li‑ion</li>
+                    <li>Runtime: Up to 20 hours</li>
+                    <li>Waterproof: IPX8</li>
+                    <li>Warranty: 3 years</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/1a3a6b/ffffff?text=Compact" alt="Star Light Torch Compact" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Compact</h4>
+                  <ul class="specs">
+                    <li>Brightness: 300 lm</li>
+                    <li>Battery: AAA x 2</li>
+                    <li>Runtime: Up to 10 hours</li>
+                    <li>Waterproof: IPX4</li>
+                    <li>Warranty: 1 year</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/1a3a6b/ffffff?text=Rechargeable" alt="Star Light Torch Rechargeable" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Rechargeable</h4>
+                  <ul class="specs">
+                    <li>Brightness: 800 lm</li>
+                    <li>Battery: Built‑in Li‑ion</li>
+                    <li>Runtime: Up to 14 hours</li>
+                    <li>Waterproof: IPX5</li>
+                    <li>Warranty: 2 years</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Transformers -->
+          <div id="transformers" class="product-block">
+            <div class="product-header">
+              <h3>Transformers</h3>
+              <p>
+                We supply industrial and commercial transformers built for reliability and safety across diverse applications.
+              </p>
+            </div>
+
+            <div class="gallery">
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/0f2444/ffffff?text=Step-Down" alt="Industrial Step-Down Transformer" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Industrial Step‑Down</h4>
+                  <ul class="specs">
+                    <li>Capacity: 5 kVA – 500 kVA</li>
+                    <li>Input: 415 V</li>
+                    <li>Output: 110 / 220 V</li>
+                    <li>Cooling: Air / Oil</li>
+                    <li>Protection: Overload & Short‑circuit</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/0f2444/ffffff?text=Isolation" alt="Isolation Transformer" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Isolation</h4>
+                  <ul class="specs">
+                    <li>Capacity: 1 kVA – 100 kVA</li>
+                    <li>Insulation: Class F/H</li>
+                    <li>Shielding: Faraday</li>
+                    <li>Applications: Medical, Labs, IT</li>
+                    <li>Compliance: IEC/IS standards</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card reveal">
+                <div class="card-media">
+                  <img src="https://placehold.co/600x400/0f2444/ffffff?text=Auto" alt="Auto Transformer" loading="lazy" />
+                </div>
+                <div class="card-body">
+                  <h4>Auto Transformer</h4>
+                  <ul class="specs">
+                    <li>Capacity: 500 VA – 50 kVA</li>
+                    <li>Variable: Optional</li>
+                    <li>Efficiency: ≥ 98%</li>
+                    <li>Applications: Industrial controls</li>
+                    <li>Enclosure: IP23/IP54</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section id="contact" class="section contact">
+        <div class="container grid-2">
+          <div class="contact-form-wrapper reveal">
+            <h2>Contact Us</h2>
+            <p>We'd love to hear from you. Send us a message and we'll respond promptly.</p>
+            <form id="contact-form" novalidate>
+              <!-- Update company email/phone/address below in the Contact Details card -->
+              <div class="form-field">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-field">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+              <div class="form-field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="How can we help you?" rows="5" required></textarea>
+              </div>
+              <button type="submit" class="button button-primary">Send Message</button>
+              <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+              <!-- If you prefer a hosted form service, set form action to your Formspree/Formspark URL and remove the JS handler in script.js -->
+            </form>
+          </div>
+
+          <aside class="contact-details reveal">
+            <h3>Company Details</h3>
+            <ul class="contact-list">
+              <!-- Replace the placeholders with your real contact details -->
+              <li><strong>Address:</strong> 123 Industrial Estate, Sector 4, Your City, Your State</li>
+              <li><strong>Phone:</strong> +91 98765 43210</li>
+              <li><strong>Email:</strong> contact@anandindustries.com</li>
+            </ul>
+            <div class="map-placeholder">
+              <!-- Replace with an embedded map if desired -->
+              <img src="https://placehold.co/640x360/e6ecff/0f2444?text=Map+Placeholder" alt="Map to Anand Industries" loading="lazy" />
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Anand Industries. All rights reserved.</p>
+        <a href="#top" class="back-to-top" aria-label="Back to top">↑ Back to top</a>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="./script.js"></script>
+  </body>
+</html>
